@@ -1,0 +1,1417 @@
+=== THÔNG TIN CUỘC HỌP ===
+File âm thanh: D:/Data_Store/Intern/CUSC/Code/paperless_meeting_system_en/ES2002d.Mix-Headset.wav
+Ngôn ngữ: en
+Thời lượng: 0:43:44
+Số người tham gia: 5
+
+=== TÓM TẮT CUỘC HỌP ===
+The final detailed design meeting for the Ninja Homo remote control takes place. The final design of the remote control will be announced in the final report. The remote control was originally designed to be a snowman with no LCD display, and kinetic power and battery with rubber buttons. There are a few changes we ve made to the original design, including backlighting the buttons with some internal LEDs. And incorporating the slogan somewhere as well. The device is going to be an LCD screen. Just a very, very basic one, very small with access to the menu through the scroll wheel and confirm button. Apart from that, it s pretty much the same as we discussed last time. And there isn't it doesn't open up to the advanced functions. So the advanced function are still hidden from you, but they ...
+
+=== TRANSCRIPT CHI TIẾT ===
+[2.7s - 4.6s] SPEAKER_00: Okay, we're all set.
+[5.8s - 6.1s] SPEAKER_00: Right.
+[6.8s - 9.3s] SPEAKER_00: Well, this is the final detailed design meeting.
+[11.9s - 16.8s] SPEAKER_00: We're going to discuss the look and feel design, user interface design, and we're going to
+[16.8s - 17.8s] SPEAKER_00: evaluate the product.
+[18.8s - 23.1s] SPEAKER_00: And the end result of this meeting has to be a decision on the details of the remote
+[23.1s - 25.2s] SPEAKER_00: control, like absolute final decision.
+[25.2s - 30.4s] SPEAKER_00: And then I'm going to have to specify the final design in the final report.
+[31.1s - 39.0s] SPEAKER_00: So just from from last time to recap, we said we were going to have a snowman shaped remote
+[39.0s - 42.5s] SPEAKER_00: control with no LCD display, no need for talk back.
+[42.7s - 48.5s] SPEAKER_00: It was hopefully going to be kinetic power and battery with rubber buttons, maybe backlighting
+[48.5s - 54.6s] SPEAKER_00: the buttons with some internal LEDs to shine through the casing, hopefully a jog dial.
+[54.6s - 58.1s] SPEAKER_00: And incorporating the slogan somewhere as well.
+[58.4s - 59.1s] SPEAKER_00: Anything I missed?
+[60.3s - 60.3s] UNKNOWN: 
+[62.1s - 68.7s] SPEAKER_00: And Sue, if you want to present your prototype, go ahead.
+[71.6s - 73.7s] SPEAKER_02: Ninja Homo made in Japan.
+[75.6s - 76.9s] SPEAKER_02: There are a few changes we've made.
+[77.8s - 83.4s] SPEAKER_02: We had a look at the expensive and it turned out to be quite expensive to have open up
+[83.4s - 84.8s] SPEAKER_02: and have lots of buttons and stuff inside.
+[85.4s - 87.4s] SPEAKER_02: So instead of this is going to be an LCD screen.
+[89.2s - 94.0s] SPEAKER_02: Just a very, very basic one, very small with access to the menu through the scroll wheel
+[94.0s - 97.2s] SPEAKER_02: and confirm button.
+[99.7s - 101.8s] SPEAKER_02: Apart from that, it's pretty much the same as we discussed last time.
+[102.2s - 105.6s] SPEAKER_04: And there isn't it doesn't open up to the advanced functions.
+[106.3s - 109.9s] SPEAKER_04: So the advanced functions are still hidden from you, but they're hidden in the sense
+[109.9s - 111.4s] SPEAKER_04: that they're not in use.
+[111.7s - 112.3s] SPEAKER_03: Where are they?
+[112.3s - 114.9s] SPEAKER_04: They're in the LCD panel on the jog dial.
+[115.8s - 121.2s] SPEAKER_04: So what kind of thing is going to be the LCD panel just displays functionally what you're
+[121.2s - 121.3s] SPEAKER_04: doing.
+[121.6s - 126.9s] SPEAKER_04: If you're using an advanced function, right, like brightness, contrast, whatever, it would
+[126.9s - 130.1s] SPEAKER_04: just say, you know, it's like it only has four columns.
+[130.1s - 134.6s] SPEAKER_04: It's a very simple LCD light or as many the minimum amount we need that the user will automatically
+[134.6s - 136.7s] SPEAKER_04: know like this is brightness or this is contrast.
+[137.6s - 143.7s] SPEAKER_04: It might even be one a bit more complex LCD panel with pictures like maybe the sun or
+[143.7s - 145.6s] SPEAKER_04: you know, the symbols of the various.
+[146.6s - 148.3s] SPEAKER_00: And what is this here?
+[148.9s - 149.7s] SPEAKER_04: That's a number pad.
+[149.9s - 153.0s] SPEAKER_00: OK, so the number pad is where are we going to have the slogan?
+[154.6s - 156.6s] SPEAKER_04: I'm just like, yeah.
+[157.6s - 158.4s] SPEAKER_00: OK, cool.
+[158.5s - 162.9s] SPEAKER_04: You have this space here and you have this thing on the side as well or at the bottom.
+[164.1s - 165.7s] SPEAKER_04: The slogans are usually quite small, right?
+[165.8s - 167.1s] SPEAKER_04: They're not like huge.
+[169.5s - 170.3s] UNKNOWN: So there's.
+[170.6s - 173.5s] SPEAKER_04: Say a button's about this size, right?
+[173.7s - 176.1s] SPEAKER_04: So you would still have plenty of space for a slogan.
+[176.5s - 181.9s] SPEAKER_00: So if this isn't to scale, what kind of dimensions are you thinking about here?
+[183.6s - 186.1s] SPEAKER_02: Well, one day the button is to be big enough to push easily with a finger.
+[186.2s - 189.6s] SPEAKER_02: So we reckon that would be about the same size as the family.
+[189.6s - 193.2s] SPEAKER_04: And so that would be about a centimeter for a button.
+[193.7s - 195.8s] SPEAKER_04: So one, two, three.
+[197.6s - 204.6s] SPEAKER_04: Four centimeters plus maybe five, nine, seven, eight.
+[205.5s - 206.1s] SPEAKER_04: Yeah, nine.
+[206.2s - 206.9s] SPEAKER_04: That sounds good.
+[206.9s - 207.7s] SPEAKER_00: Ten centimeters.
+[208.5s - 209.4s] SPEAKER_00: That would be good.
+[209.9s - 211.3s] SPEAKER_00: So ten centimeters in height.
+[211.9s - 211.9s] UNKNOWN: 
+[214.8s - 215.7s] SPEAKER_03: That'd be good.
+[215.7s - 218.1s] SPEAKER_03: In fact, a pen is about ten centimeters usually.
+[218.6s - 221.0s] SPEAKER_03: So that would be that sounds like a really good sign.
+[221.6s - 222.1s] SPEAKER_03: You see it there.
+[222.3s - 222.7s] SPEAKER_00: That's great.
+[222.8s - 224.2s] SPEAKER_00: And it's very bright as well.
+[225.4s - 227.1s] SPEAKER_03: So is it possible?
+[228.5s - 230.1s] SPEAKER_03: Just going to bring up the idea of colors.
+[230.3s - 232.5s] SPEAKER_03: Are these the colors of production?
+[232.7s - 234.2s] SPEAKER_03: Is this just what we had available?
+[234.5s - 240.2s] SPEAKER_02: We're going to have again the sort of the foggy yellow from last time that went up when you pushed the button.
+[240.9s - 241.3s] SPEAKER_02: Okay.
+[241.4s - 245.9s] SPEAKER_00: So just could you list all the things that it does so I can write them in the report?
+[248.9s - 254.2s] SPEAKER_02: This button, because it's red, it's sort of very probably we're going to use it as a power button.
+[254.3s - 257.9s] SPEAKER_02: If you hold it for maybe two seconds, I'll send it in by signal.
+[259.1s - 264.1s] SPEAKER_02: Apart from that, it's going to be used as a confirm button for the LCD screen and to use this as a jog belt.
+[264.4s - 264.8s] SPEAKER_00: Okay.
+[265.5s - 266.4s] SPEAKER_00: So that's a good button.
+[267.8s - 272.0s] SPEAKER_04: Oh, we discussed how high it is, but how wide is it?
+[273.0s - 274.0s] SPEAKER_04: How high is it?
+[274.2s - 275.2s] SPEAKER_04: No, as in the height.
+[276.1s - 277.2s] SPEAKER_04: But what about the width?
+[277.7s - 279.4s] SPEAKER_04: Oh, the depth of the actual pipe.
+[279.4s - 279.9s] SPEAKER_04: Do we need five?
+[280.0s - 281.1s] SPEAKER_04: I don't think five is.
+[281.1s - 282.6s] SPEAKER_04: Maybe about three and a half.
+[283.3s - 283.7s] SPEAKER_04: Okay.
+[284.3s - 288.4s] SPEAKER_00: Oh, is this to get an idea of scale from your thing there?
+[288.6s - 289.0s] SPEAKER_00: Okay.
+[289.3s - 290.7s] SPEAKER_00: So you can power on and off.
+[290.8s - 291.6s] SPEAKER_00: What else can you do?
+[292.0s - 294.2s] SPEAKER_02: You can skip straight to the channel using these buttons.
+[296.6s - 297.0s] UNKNOWN: Okay.
+[301.5s - 307.7s] SPEAKER_02: We're going to have the volume control here, but because we've got the LCD and the jog dial, we'll just start with use that as the volume.
+[308.1s - 309.4s] SPEAKER_00: Okay, jog dial for volume.
+[311.8s - 313.4s] SPEAKER_00: And what else do you do with the jog dial?
+[314.3s - 317.8s] SPEAKER_02: You can use it for more advanced functions like contrast, colour.
+[319.6s - 321.4s] SPEAKER_00: Contrast, brightness?
+[322.6s - 322.6s] UNKNOWN: 
+[323.4s - 324.2s] SPEAKER_00: Anything else?
+[325.3s - 327.7s] SPEAKER_02: Just whatever else we wanted to include as the advanced functions.
+[328.5s - 330.1s] SPEAKER_02: We didn't actually go through and specify them.
+[330.7s - 332.4s] SPEAKER_00: Well, as the designers, what are they?
+[333.4s - 334.6s] SPEAKER_02: What can a TV do?
+[335.8s - 338.3s] SPEAKER_04: Okay, things like brightness, contrast.
+[340.3s - 341.6s] SPEAKER_04: Maybe tuning the channels.
+[342.2s - 343.4s] SPEAKER_00: Okay, channel tuning.
+[344.1s - 344.5s] SPEAKER_00: That's a good one.
+[345.1s - 345.5s] SPEAKER_04: What else?
+[345.6s - 346.3s] SPEAKER_04: The various inputs.
+[346.4s - 349.3s] SPEAKER_04: So you have a VCR, you have which input do you have.
+[349.5s - 350.0s] SPEAKER_00: Okay.
+[350.0s - 352.0s] SPEAKER_04: Probably colour, sharpness.
+[353.2s - 354.8s] SPEAKER_04: Yeah, colour, sharpness.
+[355.7s - 360.1s] SPEAKER_04: A lot of these things will have to be free and open for users to define them.
+[360.3s - 362.6s] SPEAKER_00: Okay, what about sound settings?
+[363.2s - 364.6s] SPEAKER_00: Can you change any of those at all?
+[365.2s - 370.0s] SPEAKER_04: Audio, we have like your basic, your bass, your mid-range, your high range.
+[371.5s - 372.9s] SPEAKER_04: You can update the balance.
+[374.2s - 375.4s] SPEAKER_04: Yep, left, right balance.
+[376.3s - 378.3s] SPEAKER_04: Maybe even pre-programmed sound modes.
+[380.2s - 383.5s] SPEAKER_04: The user could determine a series of sound modes.
+[383.8s - 388.5s] SPEAKER_04: And then what could happen would be when you click on that, then we go to that setting.
+[388.8s - 389.2s] SPEAKER_04: Okay.
+[390.2s - 391.9s] SPEAKER_00: Is there anything else at all it can do?
+[393.6s - 394.7s] SPEAKER_00: Because that's fine.
+[394.7s - 396.6s] SPEAKER_00: I just need to know so I can write it down.
+[397.9s - 398.0s] SPEAKER_00: Okay.
+[400.5s - 402.1s] SPEAKER_00: Right, I guess that's it.
+[402.1s - 417.4s] SPEAKER_00: Okay, so we can now have a little look at the Excel sheet and price this thing and see if we need to rethink anything at all.
+[418.3s - 422.8s] SPEAKER_00: So for this first part here, power wise, have we got battery?
+[423.2s - 424.3s] SPEAKER_00: Do we have kinetic as well?
+[424.5s - 424.8s] SPEAKER_00: No.
+[425.1s - 426.3s] SPEAKER_00: No? Okay.
+[427.2s - 428.0s] SPEAKER_00: Just battery.
+[431.0s - 432.8s] SPEAKER_00: That's because of cost restraints, is it?
+[433.2s - 433.2s] UNKNOWN: 
+[433.2s - 433.5s] SPEAKER_00: Okay.
+[434.0s - 435.7s] SPEAKER_00: What about the electronics here?
+[436.2s - 436.9s] SPEAKER_04: Advanced chip?
+[437.8s - 439.6s] SPEAKER_04: Let me just confirm that.
+[440.0s - 444.5s] SPEAKER_04: Yes, I think so.
+[449.0s - 450.5s] SPEAKER_00: Okay, the case.
+[450.6s - 452.3s] SPEAKER_00: What does it mean by single and double, do you know?
+[453.4s - 456.7s] SPEAKER_02: I think single just be sort of one, sort of over, where it doubles this sort of thing.
+[456.7s - 458.2s] SPEAKER_00: So we want double curved.
+[460.7s - 460.7s] UNKNOWN: 
+[462.0s - 462.4s] SPEAKER_00: Plastic.
+[464.7s - 466.5s] SPEAKER_00: Is there any rubber at all in the button?
+[466.6s - 467.6s] SPEAKER_00: I think we're going to have to skip the rubber.
+[468.3s - 468.7s] SPEAKER_00: Okay.
+[469.4s - 471.9s] SPEAKER_00: And we want it special colors, don't we?
+[472.1s - 472.9s] SPEAKER_00: So I'll have to pop that.
+[472.9s - 473.5s] SPEAKER_00: Oh, no, wait.
+[473.8s - 475.3s] SPEAKER_00: How many colors have we got there?
+[476.0s - 478.0s] SPEAKER_04: For the case itself, one color.
+[478.3s - 479.3s] SPEAKER_04: It's one special color.
+[479.3s - 480.4s] SPEAKER_00: Just one color, okay.
+[480.6s - 482.3s] SPEAKER_04: Because the case unit itself, the rest of it.
+[482.6s - 482.8s] SPEAKER_04: Okay.
+[482.8s - 487.2s] SPEAKER_00: So interface wise, is it this third option we have, the two of them there?
+[487.2s - 489.7s] SPEAKER_04: One and the LC display.
+[490.4s - 490.7s] SPEAKER_00: Okay.
+[491.9s - 493.4s] SPEAKER_00: And then buttons.
+[494.7s - 495.2s] SPEAKER_00: We have what?
+[495.4s - 496.2s] SPEAKER_00: Two colors?
+[498.7s - 500.0s] SPEAKER_04: We've got push buttons as well.
+[503.2s - 505.4s] SPEAKER_00: Like, oh, it's a push button and integrated.
+[505.9s - 506.4s] SPEAKER_00: Okay.
+[506.7s - 509.4s] SPEAKER_02: I reckon we've got one button for this thing because it's just one big sheet of rubber.
+[510.6s - 512.2s] SPEAKER_02: I'm not sure if that counts.
+[512.9s - 513.3s] SPEAKER_02: Okay.
+[513.3s - 516.4s] SPEAKER_04: Let's just be safe and put like, say, four buttons for that one.
+[516.8s - 517.3s] SPEAKER_00: Okay.
+[517.9s - 518.3s] SPEAKER_04: Okay.
+[519.3s - 521.6s] SPEAKER_04: And maybe a special color for the buttons.
+[521.8s - 523.0s] SPEAKER_04: So maybe four again.
+[524.0s - 524.0s] UNKNOWN: 
+[524.3s - 524.8s] SPEAKER_04: We're already talking about that.
+[524.9s - 526.9s] SPEAKER_00: Why are we writing at the number four?
+[527.5s - 528.7s] SPEAKER_00: Where does the number four come from?
+[528.8s - 532.3s] SPEAKER_04: Because that's one button, but it's the complexity of 12 buttons.
+[532.7s - 533.2s] SPEAKER_00: Okay.
+[533.4s - 533.7s] SPEAKER_00: Right.
+[534.1s - 534.7s] SPEAKER_00: So we're writing down four?
+[534.7s - 536.6s] SPEAKER_04: We're just estimating that, yeah, it will be less.
+[536.8s - 537.3s] SPEAKER_00: Okay.
+[539.4s - 541.4s] SPEAKER_00: Are we wanting them in?
+[541.6s - 542.2s] SPEAKER_00: No.
+[542.4s - 542.8s] SPEAKER_00: No?
+[543.3s - 544.6s] SPEAKER_00: Is everything going to be plastic?
+[545.3s - 545.3s] UNKNOWN: 
+[545.7s - 548.7s] SPEAKER_00: So we're quite far over.
+[549.5s - 551.0s] SPEAKER_00: Something's going to have to go.
+[551.8s - 553.5s] SPEAKER_00: We're at 16.8.
+[554.8s - 558.4s] SPEAKER_03: How are we going to achieve this high-end product?
+[560.0s - 565.4s] SPEAKER_00: Well, something has to go to the tune of 2.3 euro.
+[566.5s - 567.6s] SPEAKER_00: So let me see.
+[567.6s - 568.4s] SPEAKER_00: What are we?
+[569.2s - 569.6s] SPEAKER_03: 2.3?
+[569.8s - 570.4s] SPEAKER_03: 4.3?
+[571.0s - 571.8s] SPEAKER_00: Oh, yes, sorry.
+[571.8s - 572.8s] SPEAKER_00: 4.3.
+[573.1s - 573.8s] SPEAKER_00: This is a lot.
+[574.0s - 575.9s] SPEAKER_02: Well, we could take it once if we're making it single curve.
+[576.5s - 577.5s] SPEAKER_02: Just fill in those bits.
+[579.5s - 579.5s] UNKNOWN: 
+[579.6s - 580.7s] SPEAKER_04: How much would that save us?
+[580.7s - 581.4s] SPEAKER_04: How much would that save us?
+[581.4s - 582.5s] SPEAKER_04: That would only save you one.
+[582.5s - 582.8s] SPEAKER_04: One.
+[582.8s - 587.7s] SPEAKER_04: The other thing could be that you could take away the LCD panel and the advanced chip together.
+[588.6s - 594.0s] SPEAKER_04: Because when you do something on the TV, the TV responds and reacts as well.
+[594.0s - 597.2s] SPEAKER_04: So the user could be looking at the TV and pushing this thing.
+[597.6s - 598.9s] SPEAKER_04: So we may not need to.
+[599.5s - 602.8s] SPEAKER_04: So when we scroll, we need just some way to get the TV to respond.
+[603.4s - 605.1s] SPEAKER_04: Which I think is a technically doable thing.
+[605.6s - 607.7s] SPEAKER_00: So what's our reviewed suggestion?
+[608.7s - 610.6s] SPEAKER_00: Take away the LCD display.
+[612.8s - 614.4s] SPEAKER_04: And the advanced chip goes away as well.
+[614.7s - 617.9s] SPEAKER_00: To be replaced with a regular chip.
+[622.0s - 623.6s] SPEAKER_04: So what that means is that...
+[623.6s - 625.9s] SPEAKER_00: And so we've got 0.3 to get rid of.
+[628.3s - 630.1s] SPEAKER_00: Where are the four push buttons?
+[630.5s - 631.5s] SPEAKER_00: Or where exactly now?
+[631.7s - 633.5s] SPEAKER_04: The 12 buttons that you see there.
+[634.0s - 634.9s] SPEAKER_00: 12 buttons?
+[635.5s - 637.9s] SPEAKER_02: It's one piece of rubber, but it's going to have 12 buttons.
+[638.2s - 639.9s] SPEAKER_04: Functionally you're going to have to intercept.
+[640.0s - 641.7s] SPEAKER_04: So 4 is a good estimate for...
+[641.7s - 642.4s] SPEAKER_00: Do you think?
+[643.0s - 643.4s] SPEAKER_04: Yeah.
+[643.8s - 646.2s] SPEAKER_04: You can't actually cut...
+[646.2s - 647.9s] SPEAKER_04: It's like three times the number of buttons.
+[648.1s - 648.9s] SPEAKER_04: 4, 8, 12.
+[649.6s - 652.4s] SPEAKER_00: Is that one big button or is it 12 buttons?
+[652.9s - 654.3s] SPEAKER_00: How can it be something in between?
+[654.4s - 656.8s] SPEAKER_04: It needs to be more than one big button.
+[657.3s - 660.8s] SPEAKER_04: Because if you open up your phone underneath, there's actually one button underneath.
+[661.0s - 663.6s] SPEAKER_04: It's just that the panel itself is a single panel.
+[664.0s - 664.3s] SPEAKER_00: Okay.
+[664.5s - 666.7s] SPEAKER_00: Well, we have 0.3 to get rid of somewhere.
+[668.1s - 669.9s] SPEAKER_04: Just report that it has to be over budget.
+[671.4s - 672.1s] SPEAKER_04: Or the colors.
+[672.3s - 674.5s] SPEAKER_04: You could take away colors for the buttons.
+[674.5s - 676.5s] SPEAKER_03: Yeah, we could just go with...
+[676.5s - 677.7s] SPEAKER_04: Normal colored buttons.
+[679.6s - 681.8s] SPEAKER_00: Do you want color differentiation here?
+[682.2s - 683.5s] SPEAKER_04: No, that's not the button we're talking about.
+[684.2s - 685.8s] SPEAKER_04: The buttons only refer to the pad.
+[686.7s - 687.2s] SPEAKER_00: Right.
+[688.1s - 689.3s] SPEAKER_00: Take that off.
+[690.2s - 690.7s] SPEAKER_00: Aww.
+[692.3s - 693.3s] SPEAKER_04: It's back to the original.
+[694.9s - 697.2s] SPEAKER_04: So then these just become normal colored buttons.
+[698.0s - 700.0s] SPEAKER_04: So that might be some way of cutting the cost.
+[701.6s - 702.2s] SPEAKER_00: Okay.
+[702.2s - 703.6s] SPEAKER_00: Oh, that's a shame.
+[705.5s - 706.0s] SPEAKER_00: Right.
+[707.2s - 708.6s] SPEAKER_00: So take away that completely.
+[709.0s - 709.5s] SPEAKER_00: Aww.
+[710.4s - 711.5s] SPEAKER_00: And now we're under budget.
+[712.0s - 714.7s] SPEAKER_00: So we do have 0.5 euro to play with if we wanted.
+[716.2s - 717.9s] SPEAKER_03: How about with embossing the logo?
+[718.0s - 719.4s] SPEAKER_03: Isn't that going to cost us some money?
+[719.9s - 721.0s] SPEAKER_00: Doesn't say so.
+[721.8s - 724.0s] SPEAKER_03: I think that probably counts as our special form for buttons.
+[724.6s - 725.9s] SPEAKER_00: Yeah, that's a good idea.
+[727.6s - 728.1s] SPEAKER_00: One.
+[730.2s - 732.7s] SPEAKER_00: Does that mean that one button has a special form?
+[733.7s - 735.2s] SPEAKER_02: I think there's just one button.
+[735.6s - 735.9s] SPEAKER_02: Yeah.
+[736.8s - 737.0s] SPEAKER_00: Okay.
+[737.8s - 738.9s] SPEAKER_00: Well, there we go.
+[739.0s - 741.3s] SPEAKER_00: So I'm just going to have to redraw this now.
+[741.3s - 743.1s] SPEAKER_00: So we're not going to have the LCD anymore.
+[743.6s - 745.7s] SPEAKER_00: We're just going to have it on the TV.
+[745.7s - 746.8s] SPEAKER_00: It'll show you what you're doing.
+[747.1s - 748.3s] SPEAKER_00: Which I think is fair enough.
+[748.8s - 751.1s] SPEAKER_00: And so this is going to be one big thing here.
+[751.1s - 752.5s] UNKNOWN: So, what's the goal?
+[755.2s - 761.1s] SPEAKER_03: Was the goal in your prototype design that it be as low profile as possible?
+[762.2s - 763.4s] SPEAKER_03: What do you mean by profile?
+[763.7s - 765.3s] SPEAKER_03: Sort of flat as possible.
+[766.1s - 766.1s] UNKNOWN: 
+[766.3s - 768.9s] SPEAKER_02: The ambition of being quite deep, sort of.
+[768.9s - 769.2s] SPEAKER_02: Yeah.
+[769.2s - 770.7s] SPEAKER_02: Deep enough to be comfy to hold in your hands.
+[771.1s - 771.1s] UNKNOWN: 
+[771.6s - 774.3s] SPEAKER_04: We didn't have enough play dough to make it.
+[774.3s - 774.9s] SPEAKER_04: Yeah, alright.
+[775.8s - 777.0s] SPEAKER_04: Okay, just don't know.
+[777.9s - 781.5s] SPEAKER_04: So there's one more dimension to the thing which we need to add in.
+[781.5s - 782.6s] SPEAKER_04: You might want to add in a report.
+[782.7s - 783.7s] SPEAKER_04: Length, width and height.
+[784.1s - 784.6s] SPEAKER_00: Okay.
+[785.7s - 788.4s] SPEAKER_00: So just to be thorough then.
+[788.7s - 791.9s] SPEAKER_00: Width wise, we're looking at about what, three centimeters or something?
+[792.3s - 792.8s] SPEAKER_00: Yeah.
+[793.2s - 793.6s] SPEAKER_00: Okay.
+[794.1s - 797.9s] SPEAKER_00: And then so height wise.
+[801.6s - 803.2s] SPEAKER_00: How tall do you envisage being?
+[804.0s - 804.6s] SPEAKER_00: About that thick?
+[805.1s - 806.1s] SPEAKER_00: About two centimeters.
+[806.9s - 807.0s] UNKNOWN: Okay.
+[807.2s - 809.0s] SPEAKER_03: Two's not very high at all though.
+[809.4s - 811.9s] SPEAKER_04: This is about two.
+[812.9s - 813.9s] SPEAKER_04: Slightly more than two.
+[814.2s - 815.2s] SPEAKER_04: About that thick.
+[815.5s - 816.9s] SPEAKER_00: Maybe closer to three.
+[817.9s - 820.3s] SPEAKER_00: Okay, we'll say 2.5.
+[820.6s - 821.2s] SPEAKER_00: Okay.
+[821.8s - 824.2s] SPEAKER_00: So we have it within cost anyway.
+[826.6s - 827.9s] SPEAKER_00: So yeah, project evaluation.
+[827.9s - 829.6s] SPEAKER_00: Project evaluation is this point.
+[836.6s - 838.6s] SPEAKER_00: Okay, so can we close that?
+[838.8s - 841.5s] SPEAKER_00: This is what the final spec is going to be.
+[841.9s - 844.2s] SPEAKER_00: So I'm just going to have to...
+[844.2s - 844.8s] SPEAKER_00: Yeah, that's fine.
+[846.3s - 849.7s] SPEAKER_03: It's probably just, I don't know if it's worth getting into.
+[851.0s - 856.3s] SPEAKER_03: But just in that we want this to be stylish, should we think a little bit more out of the box in terms of a button grid?
+[856.3s - 865.9s] SPEAKER_03: Because I've seen there's lots of devices out there that instead of taking your standard nine square grid and have it sort of stylized or in a different concept.
+[866.4s - 868.9s] SPEAKER_04: I think that's something that's very hard to catch.
+[869.3s - 869.4s] SPEAKER_04: Yeah.
+[869.5s - 872.4s] SPEAKER_04: So you restrict the number of people who want to try something.
+[872.5s - 873.1s] SPEAKER_04: Sure, okay.
+[873.3s - 875.4s] SPEAKER_04: The look and the color is something which is cool.
+[875.6s - 878.9s] SPEAKER_04: I think that there's also that factor of if it's too unfamiliar.
+[879.9s - 880.2s] SPEAKER_04: Okay, sure.
+[880.6s - 882.0s] SPEAKER_04: Because when you put it on the shelf...
+[882.0s - 883.0s] SPEAKER_04: What about button shape? Square buttons?
+[883.0s - 888.5s] SPEAKER_04: Yeah, button shape might be a good idea to change rather than positioning.
+[888.7s - 895.6s] SPEAKER_04: Because I think positioning is ingrained into the telephone kind of pad.
+[895.8s - 896.7s] SPEAKER_00: Okay, right.
+[898.9s - 918.6s] SPEAKER_00: So at this point we discussed how satisfied we all are with these four points, with the room for creativity in the project and leadership and teamwork and the stuff we had around us, I guess.
+[923.1s - 931.0s] SPEAKER_03: Do you want me to do my design evaluation last?
+[932.2s - 933.9s] SPEAKER_00: I wasn't really sure what that was.
+[933.9s - 934.5s] SPEAKER_03: Design evaluation first?
+[935.6s - 935.9s] SPEAKER_00: Yeah.
+[936.3s - 941.1s] SPEAKER_00: Yeah, go for that first. I wasn't entirely sure what he was supposed to be doing that.
+[941.3s - 942.9s] SPEAKER_00: But you go for it.
+[943.7s - 946.3s] SPEAKER_03: Alright, so the way this works, I'm going to need to plug into PowerPoint.
+[946.3s - 948.4s] SPEAKER_03: I'll try and do it as quick as possible.
+[952.0s - 953.4s] SPEAKER_03: I'll just go over your head if that's okay.
+[954.6s - 956.0s] SPEAKER_04: I don't think you need the power.
+[956.7s - 957.3s] SPEAKER_04: What's that?
+[957.9s - 958.4s] SPEAKER_04: It's okay.
+[958.9s - 959.7s] SPEAKER_04: I don't need the PowerPoint?
+[960.2s - 961.8s] SPEAKER_04: No, the power cord itself.
+[961.9s - 962.5s] SPEAKER_04: Oh, of course.
+[962.8s - 964.8s] SPEAKER_04: So then you have a bit more freedom.
+[964.8s - 966.1s] SPEAKER_04: I'll just do a bit more.
+[970.4s - 970.7s] SPEAKER_03: Okay.
+[972.4s - 980.6s] SPEAKER_03: So what this is is for us to use kind of like ideas that I've set up.
+[980.6s - 996.1s] SPEAKER_03: I've reviewed all of the points of discussion from the beginning and used that as a criteria of evaluation for the current design or the plan so we can review that.
+[996.7s - 1002.8s] SPEAKER_03: I think it's going to end up being sort of elementary because we're not going to probably use it to change anything.
+[1005.5s - 1010.9s] SPEAKER_03: I'm going to write up our results on the board.
+[1011.1s - 1015.7s] SPEAKER_03: This will be a way for us to go through and decide if we review where we stand.
+[1017.8s - 1017.8s] UNKNOWN: 
+[1022.3s - 1027.2s] SPEAKER_03: So sort of bringing together two things, design goals and also the market research that we had.
+[1027.2s - 1033.8s] SPEAKER_03: When we write this, one is high in succeeding or fitting to our original aim and seven is low.
+[1036.9s - 1043.7s] SPEAKER_03: We've been asked to collectively write this so we can try and work on a consensus system.
+[1045.0s - 1046.6s] SPEAKER_03: So we just come to an agreement.
+[1047.9s - 1051.8s] SPEAKER_03: So the first one, stylish look and feel.
+[1052.8s - 1053.7s] SPEAKER_03: I rate that pretty highly.
+[1053.7s - 1057.1s] SPEAKER_00: Well, yeah, compared to most remote controllers you see, that's pretty good.
+[1057.7s - 1059.3s] SPEAKER_00: I'd say a six or something.
+[1060.0s - 1061.1s] SPEAKER_00: What does anybody else think?
+[1061.2s - 1067.7s] SPEAKER_03: My only reservation with it was that we basically went with yellow because it's the company's color and I don't know if yellow is going to really be a hit.
+[1070.8s - 1071.2s] SPEAKER_00: Okay.
+[1071.6s - 1072.7s] SPEAKER_03: Five then.
+[1073.2s - 1073.9s] SPEAKER_03: What do you guys think?
+[1074.1s - 1075.6s] SPEAKER_00: I would say five or six.
+[1077.0s - 1077.0s] UNKNOWN: 
+[1077.0s - 1077.3s] SPEAKER_00: Yep.
+[1078.2s - 1078.3s] SPEAKER_03: Okay.
+[1081.2s - 1082.8s] SPEAKER_04: It's one to seven.
+[1083.4s - 1084.1s] SPEAKER_04: Oh, yes.
+[1084.2s - 1086.3s] SPEAKER_04: Then I would say two or three.
+[1088.4s - 1089.2s] SPEAKER_04: Wait, what's the scale?
+[1089.4s - 1089.8s] SPEAKER_04: One to seven.
+[1090.8s - 1091.8s] SPEAKER_04: One is high.
+[1092.6s - 1093.3s] SPEAKER_02: Okay.
+[1096.5s - 1097.2s] SPEAKER_03: Okay.
+[1097.2s - 1097.2s] UNKNOWN: 
+[1098.5s - 1098.9s] SPEAKER_03: Okay.
+[1100.9s - 1102.6s] SPEAKER_03: Control high tech innovation.
+[1102.9s - 1104.6s] SPEAKER_00: Well, it's not really jogged out.
+[1104.6s - 1110.4s] SPEAKER_03: So we've had to remove a few of our features we wanted, but jog dial.
+[1110.9s - 1113.0s] SPEAKER_04: I'd say it's more three or four.
+[1113.0s - 1113.5s] SPEAKER_04: Maybe three.
+[1113.5s - 1116.6s] SPEAKER_04: Medium, but going towards a little bit higher than medium.
+[1117.2s - 1117.4s] SPEAKER_04: Three?
+[1118.7s - 1118.9s] SPEAKER_04: Okay.
+[1122.6s - 1125.6s] SPEAKER_03: Style reflects a fruit inspired color design.
+[1126.1s - 1126.8s] SPEAKER_03: I shouldn't have said color.
+[1127.6s - 1133.4s] SPEAKER_04: The blue colors don't actually represent the color except for the red button.
+[1133.4s - 1135.1s] SPEAKER_04: I think it's for one of the...
+[1135.1s - 1137.5s] SPEAKER_00: But the yellow, I mean it could be a yellow color.
+[1137.5s - 1142.0s] SPEAKER_04: Yeah, the yellow is more representative of the color, but the button itself, the blue, can be anything else.
+[1142.2s - 1143.8s] SPEAKER_04: Okay, so two.
+[1146.9s - 1147.1s] SPEAKER_03: Okay.
+[1148.6s - 1151.4s] SPEAKER_03: And design is simple to use, simple in features.
+[1152.0s - 1154.2s] SPEAKER_00: Yeah, it's really basic looking, isn't it?
+[1154.2s - 1155.6s] SPEAKER_00: I mean, I'd give that nearly a one.
+[1157.0s - 1157.8s] SPEAKER_03: What do you guys think?
+[1158.1s - 1158.5s] SPEAKER_03: Yeah, one.
+[1159.1s - 1159.7s] SPEAKER_03: That's fine.
+[1159.7s - 1159.8s] SPEAKER_03: Two.
+[1163.7s - 1165.8s] SPEAKER_03: Soft and spongy, we achieved that.
+[1166.0s - 1168.0s] SPEAKER_03: We've used mostly plastic in the end.
+[1168.2s - 1169.5s] SPEAKER_03: It's going to be quite...
+[1169.5s - 1171.7s] SPEAKER_03: Yeah, it's like a bit of a compromise for price.
+[1172.8s - 1172.8s] UNKNOWN: 
+[1174.0s - 1174.6s] SPEAKER_00: Five?
+[1175.1s - 1176.1s] SPEAKER_00: That's really low.
+[1176.4s - 1177.8s] SPEAKER_02: We'll have to use plastic to...
+[1177.8s - 1178.6s] SPEAKER_00: Yeah, I suppose.
+[1181.3s - 1184.1s] SPEAKER_03: Could we have used an entirely rubber frame?
+[1184.7s - 1185.9s] SPEAKER_03: Is that an option?
+[1186.5s - 1189.5s] SPEAKER_03: It would be cost-sparing, wouldn't it?
+[1189.9s - 1190.9s] SPEAKER_03: Yeah, 10 cents left.
+[1190.9s - 1192.4s] SPEAKER_03: Logo, we've got it in there, haven't we?
+[1192.6s - 1193.0s] SPEAKER_00: Yeah.
+[1193.9s - 1196.1s] SPEAKER_00: Going to have that on the side, don't we, right there, I think.
+[1199.1s - 1200.5s] SPEAKER_03: And it's within budget.
+[1201.2s - 1202.1s] SPEAKER_03: It is, isn't it?
+[1203.1s - 1207.5s] SPEAKER_03: Okay, so we can say then, out of a possible...
+[1208.3s - 1209.5s] SPEAKER_03: Or what would be our...
+[1210.4s - 1212.1s] SPEAKER_00: Out of 49, I think.
+[1212.2s - 1215.1s] SPEAKER_03: Yeah, out of 49 with zero being highest.
+[1216.9s - 1219.3s] SPEAKER_03: We are at...
+[1219.3s - 1223.1s] SPEAKER_03: 10, 2, 7, 8, 10, 15.5.
+[1226.9s - 1228.3s] SPEAKER_03: Pretty good.
+[1230.3s - 1232.6s] SPEAKER_03: Translate to something like...
+[1232.6s - 1241.4s] SPEAKER_03: About approximately 72% efficacy of our original goal, right?
+[1242.2s - 1245.1s] SPEAKER_03: I think, because if you turn that into...
+[1245.1s - 1248.8s] SPEAKER_03: 100 would be about...
+[1248.8s - 1249.8s] SPEAKER_00: Twice that.
+[1249.8s - 1251.3s] SPEAKER_00: About 31.
+[1252.4s - 1253.8s] SPEAKER_03: And then invert that.
+[1254.2s - 1256.4s] SPEAKER_00: Well, you have a 69-70%...
+[1256.4s - 1259.0s] SPEAKER_03: Oh, right, about 70%.
+[1259.0s - 1260.0s] SPEAKER_00: It's pretty good.
+[1260.8s - 1261.7s] SPEAKER_03: Okay, good.
+[1262.0s - 1264.8s] SPEAKER_03: That was just a little formality for us to go through.
+[1265.9s - 1265.9s] UNKNOWN: 
+[1266.6s - 1268.2s] SPEAKER_03: 100 pound pen.
+[1270.5s - 1270.9s] SPEAKER_03: Sorry.
+[1273.5s - 1275.1s] SPEAKER_00: All right.
+[1275.7s - 1276.9s] SPEAKER_03: The cameras did.
+[1278.0s - 1279.4s] SPEAKER_00: Is that you all finished?
+[1279.6s - 1280.6s] SPEAKER_03: Yeah, that's me.
+[1280.7s - 1283.0s] SPEAKER_03: I did have one other frame.
+[1283.6s - 1292.7s] SPEAKER_03: I thought, not knowing how we would deal with this information, I thought, okay, in theory, this kind of process would be about refining our design, revisiting our original goals.
+[1293.2s - 1297.9s] SPEAKER_03: It's not something I need to push through, but I thought, should we be thinking more about the dimensions?
+[1299.3s - 1303.3s] SPEAKER_03: Sort of like more of a three-dimensional shape as well as opposed to just that flat.
+[1304.2s - 1306.0s] SPEAKER_03: Could our design involve a series of colors?
+[1306.1s - 1311.3s] SPEAKER_03: That it's more of like a line where we have sort of the harvest line or the vibrant...
+[1312.7s - 1313.1s] SPEAKER_03: Whatever.
+[1313.3s - 1317.1s] SPEAKER_03: Just some theme and then we have different tones, lines, green, lemon.
+[1318.1s - 1319.0s] SPEAKER_03: It's just discussion.
+[1319.2s - 1320.4s] SPEAKER_03: Obviously, we can just abandon this.
+[1320.5s - 1320.8s] SPEAKER_03: It's fine.
+[1321.7s - 1324.7s] SPEAKER_03: Just thinking about what we originally set out to do.
+[1325.2s - 1325.4s] SPEAKER_03: Right.
+[1326.7s - 1328.5s] SPEAKER_00: Okay, great.
+[1329.4s - 1334.5s] SPEAKER_00: Are you submitting the evaluation criteria?
+[1335.6s - 1337.2s] SPEAKER_00: Or am I? I don't know what your instructions have been.
+[1339.3s - 1341.0s] SPEAKER_03: I think to record it.
+[1341.4s - 1343.1s] SPEAKER_03: I haven't been asked to submit it yet.
+[1343.6s - 1343.9s] SPEAKER_00: Okay.
+[1345.6s - 1348.7s] SPEAKER_00: Just wondering if I need to include it in the minutes because if you're submitting it anyway...
+[1348.7s - 1349.3s] SPEAKER_00: I will, yeah.
+[1349.3s - 1349.9s] SPEAKER_00: Okay, great.
+[1352.8s - 1353.2s] SPEAKER_00: Right.
+[1354.0s - 1359.0s] SPEAKER_00: Well, next up then, because we've done finance, is the project evaluation.
+[1360.8s - 1361.5s] SPEAKER_04: Okay, I'm listening.
+[1361.7s - 1364.6s] SPEAKER_04: I'm just trying to incorporate the logo into the thing.
+[1364.7s - 1364.7s] UNKNOWN: 
+[1364.7s - 1366.5s] SPEAKER_04: So I'm playing with the Play-Doh as well.
+[1367.4s - 1368.5s] SPEAKER_04: Just in case you're wondering.
+[1369.0s - 1370.1s] SPEAKER_04: Is he still playing with the Play-Doh?
+[1387.2s - 1388.7s] SPEAKER_04: Just about right.
+[1388.9s - 1390.1s] SPEAKER_04: Can't you get your Lego?
+[1390.8s - 1391.4s] SPEAKER_04: My Lego.
+[1393.8s - 1395.4s] SPEAKER_04: That's how I feel.
+[1400.4s - 1401.7s] SPEAKER_00: Right, okay.
+[1403.5s - 1412.6s] SPEAKER_00: Well, do you want to just individually say what you think about these four points and not those four points, my four points?
+[1412.6s - 1414.6s] SPEAKER_00: So, hold on a minute.
+[1417.1s - 1418.6s] SPEAKER_00: We've got a different...
+[1434.2s - 1437.3s] SPEAKER_03: I like those printer cables that just have the two little butterfly clips.
+[1437.6s - 1438.2s] SPEAKER_03: Yeah, yeah, yeah.
+[1438.2s - 1438.9s] SPEAKER_03: It's really quick.
+[1439.8s - 1440.9s] SPEAKER_00: Right, okay.
+[1441.9s - 1443.0s] SPEAKER_00: Yeah, here we are.
+[1444.3s - 1446.9s] SPEAKER_00: As I know, we'll do this alphabetically.
+[1449.1s - 1449.9s] SPEAKER_00: Do you want to start, Andrew?
+[1450.0s - 1450.4s] SPEAKER_03: Sure.
+[1451.5s - 1453.3s] SPEAKER_03: So what is it you're asking of me now?
+[1453.4s - 1454.0s] SPEAKER_00: I don't know.
+[1454.1s - 1457.8s] SPEAKER_00: Just your opinion on those four points really and how we use them.
+[1458.0s - 1459.7s] SPEAKER_00: Sort of our work on setting this up.
+[1459.8s - 1460.2s] SPEAKER_00: Yeah.
+[1461.8s - 1462.7s] SPEAKER_03: Well, okay.
+[1462.8s - 1463.9s] SPEAKER_03: I'll just go through your system.
+[1463.9s - 1479.5s] SPEAKER_03: The room is fairly institutional, but the main thing is I think our use of this space is more just to report on things as opposed to be creative and constructive.
+[1479.9s - 1488.6s] SPEAKER_03: It would probably help to have sort of a cumulative effect of we have ideas and we come back and then the ideas are still in discussion.
+[1489.1s - 1492.3s] SPEAKER_03: In other words, this room is sort of a centre point of creativity.
+[1492.8s - 1495.9s] SPEAKER_03: Whereas in reality, as we've gone through this, it's not really a centre point of creativity.
+[1496.0s - 1496.9s] SPEAKER_03: It's more just a...
+[1497.4s - 1502.1s] SPEAKER_00: Do you feel that you were able to have quite a lot of creative input into this?
+[1502.4s - 1512.9s] SPEAKER_03: Yeah, yeah, but that's just the thing is the question in terms of the first point there, the room, it feels as though the creativity goes on when we leave and then we come here and then we kind of put out our ideas and then...
+[1512.9s - 1515.5s] SPEAKER_00: I don't think it means the room as in this room.
+[1515.5s - 1517.1s] SPEAKER_00: I think it means like, you know...
+[1517.1s - 1518.0s] SPEAKER_03: Oh, right, right, all right.
+[1519.2s - 1522.4s] SPEAKER_03: I just looked up and saw, okay, wait for it, digital pens, the room.
+[1523.3s - 1524.0s] SPEAKER_03: No, of course, yeah.
+[1524.0s - 1528.9s] SPEAKER_00: I think it means did you feel you were able to give creative input.
+[1528.9s - 1552.7s] SPEAKER_03: Yeah, okay, yeah, answering the question in those terms, I'd say that actually there's sort of a tease of creativity because we're asked to work through this, but actually the guidelines are fairly contrived in terms of, okay, fashion trends, say fruit and vegetable colour scheme, but then we're told to use the company colours.
+[1553.1s - 1553.7s] SPEAKER_03: So what do we do?
+[1553.7s - 1560.6s] SPEAKER_03: We're told, okay, think in terms of style and look and feel and technology, but build something for 12 and a half pounds.
+[1560.9s - 1568.6s] SPEAKER_03: Okay, so actually, the creativity was more of like a sort of a formality than...
+[1568.6s - 1570.7s] SPEAKER_04: You feel like caged within whatever...
+[1571.4s - 1571.6s] SPEAKER_04: Yeah, whatever constraints.
+[1571.8s - 1576.0s] SPEAKER_04: It's like a balloon in a cage, it can go so big, if not hit the side, the constraints do come in.
+[1576.0s - 1579.5s] SPEAKER_00: Actually, let's take each point and everybody discuss that I think, yeah.
+[1579.6s - 1581.7s] SPEAKER_00: So still on the topic of room for creativity.
+[1583.2s - 1584.1s] SPEAKER_00: Next up is Craig.
+[1585.5s - 1586.4s] SPEAKER_02: I agree with his point.
+[1587.5s - 1593.0s] SPEAKER_02: It's quite a lot of fun to go through and then you have to start at the end and go, right, we've got to cut everything out because we don't have enough money.
+[1594.0s - 1594.0s] UNKNOWN: 
+[1595.5s - 1605.4s] SPEAKER_04: I think another point is that the meetings are more brainstorming sessions than meetings, so time is also a very strong factor and structure.
+[1606.3s - 1615.7s] SPEAKER_04: Because for brainstorming meeting, you want a structure that allows ideas to get tossed, to be evaluated and to be reviewed and to get feedback and come back.
+[1616.0s - 1622.1s] SPEAKER_04: And I guess that point about the room not being very friendly to that, I think that's a very big thing.
+[1622.1s - 1625.1s] SPEAKER_04: And I think the fact that we're wearing these things restricts...
+[1625.1s - 1629.6s] SPEAKER_04: I feel it because I wear my glasses, right, but that irritates me, right?
+[1629.8s - 1635.1s] SPEAKER_04: It does actually affect whether you feel comfortable to communicate.
+[1635.2s - 1639.7s] SPEAKER_04: I feel like I'm hiding behind the equipment rather than the equipment is helping me.
+[1640.0s - 1642.9s] SPEAKER_00: So you think a more relaxed atmosphere would be more conducive to creative thinking?
+[1642.9s - 1648.9s] SPEAKER_04: Not so much an atmosphere, the atmosphere is very relaxed, but the gear creates boundaries to that.
+[1648.9s - 1652.9s] SPEAKER_04: And the time given also restricts.
+[1654.5s - 1657.5s] SPEAKER_00: Very good. What about leadership?
+[1659.1s - 1662.6s] SPEAKER_00: I don't know if that means like if I did a good job or something.
+[1664.9s - 1669.6s] SPEAKER_03: My sense on that is sort of what kind of guidance and direction and encouragement...
+[1669.6s - 1672.8s] SPEAKER_00: Some like your personal coach person and stuff like that.
+[1673.1s - 1676.7s] SPEAKER_03: Yeah, and you as well. I've been a team leader.
+[1676.7s - 1677.6s] SPEAKER_00: Okay.
+[1679.1s - 1680.9s] SPEAKER_03: Yeah, I think it's good.
+[1681.1s - 1689.1s] SPEAKER_03: I mean, my personal views on leadership is that effective leadership sort of gives people a certain room for freedom and delegation,
+[1689.3s - 1694.4s] SPEAKER_03: but then to come back to something that they take great ownership and innovative thought with.
+[1694.8s - 1702.0s] SPEAKER_03: In reality, I think here the different elements of leadership, such as the original briefing and then the personal coach
+[1702.0s - 1710.6s] SPEAKER_03: and then having you with the meeting agenda is actually quite a confining framework to work within.
+[1711.1s - 1717.7s] SPEAKER_03: And so it is leadership, almost to the point of sort of disempowering the team member.
+[1719.0s - 1722.9s] SPEAKER_03: But it's not bad leadership, it's just sort of fairly strong.
+[1723.8s - 1730.2s] SPEAKER_03: It turns the individual into more of like a sort of predetermined mechanism as opposed to...
+[1730.2s - 1732.1s] SPEAKER_00: So maybe a little too controlling?
+[1733.5s - 1734.7s] SPEAKER_03: Yeah, oh, yeah.
+[1734.8s - 1736.6s] SPEAKER_04: I think controlling is not the right word.
+[1737.1s - 1738.6s] SPEAKER_04: The interactions are very structured.
+[1738.9s - 1745.9s] SPEAKER_04: I think structure is probably what you're saying that each individual is structured to one particular task rather than controlling.
+[1746.0s - 1750.8s] SPEAKER_04: I don't mean as a sense of control because decisions have been made in terms of a consensus, right?
+[1750.8s - 1757.0s] SPEAKER_04: We go around and we think about it, but that process actually says you have to do it in a certain way.
+[1757.4s - 1762.7s] SPEAKER_04: It doesn't tell you, you know, sometimes you might want to be a bit more creative in terms of the process.
+[1765.3s - 1767.0s] SPEAKER_00: Okay, what about teamwork?
+[1770.4s - 1771.4s] SPEAKER_02: Did you want to comment?
+[1771.4s - 1774.6s] SPEAKER_02: I reckon that was a bit hard because we could only discuss things in the meeting.
+[1776.0s - 1779.2s] SPEAKER_02: If we could just go up to somebody outside the meeting and have a quick talk with them, it would have been a lot easier.
+[1781.4s - 1790.9s] SPEAKER_04: I think you tried to use the common share folder to communicate, but it just comes back to us so slow in the email.
+[1792.1s - 1795.8s] SPEAKER_04: It doesn't have a messenger that would go, woo!
+[1796.1s - 1798.1s] SPEAKER_00: Did you guys get the email I sent you?
+[1798.2s - 1798.4s] SPEAKER_00: Yeah, yeah, I got the email.
+[1798.4s - 1800.6s] SPEAKER_00: Oh, that's right, I was wondering if that got there, okay.
+[1802.5s - 1814.0s] SPEAKER_00: Okay, so to summarise the teamwork issue, saying that if we could communicate outside the meeting, you know, just like quick questions, quick thoughts, whatever, it probably would be easier.
+[1814.0s - 1819.3s] SPEAKER_04: I think the tools that they were given, the tool set that were given to us are fancy, but they don't support collaboration.
+[1819.6s - 1822.4s] SPEAKER_04: I think that's the word. They don't support the team working together.
+[1823.4s - 1825.0s] SPEAKER_04: They're still very individual tools.
+[1825.0s - 1846.5s] SPEAKER_03: Yeah, I mean, sort of taking upon that idea, the way I see this is that the structure in which we've approached this whole task is quite contrary to the principle of teamwork, because the tasks were sort of divided, and then the work went on in isolation.
+[1847.0s - 1850.1s] SPEAKER_03: I don't know what you guys did while you were together. Maybe that was a bit different.
+[1851.0s - 1851.7s] SPEAKER_03: Potato fund.
+[1851.7s - 1867.5s] SPEAKER_03: Yeah, but, but actually, if you if you imagine the entire, the completely same task given to us, but us said, okay, first thing we have to do is come up with, let's say, a design concept, and we sit here together and do it.
+[1867.6s - 1867.8s] SPEAKER_03: Yeah.
+[1868.0s - 1877.0s] SPEAKER_03: Well, that's what teamwork is to say, okay, go off and don't talk to each other. It's actually sort of predisposes you to quite the contrary of teamwork.
+[1877.4s - 1877.9s] SPEAKER_03: Okay.
+[1877.9s - 1880.4s] SPEAKER_03: Not that we haven't done I think the best we could have done.
+[1880.4s - 1882.6s] SPEAKER_03: Okay, not dissatisfied with it.
+[1882.9s - 1883.2s] SPEAKER_00: Right.
+[1884.3s - 1886.3s] SPEAKER_00: Anything else to say on teamwork at all?
+[1886.6s - 1887.2s] SPEAKER_00: No, really.
+[1887.3s - 1895.4s] SPEAKER_00: Okay. And what about the, you know, how we use the whiteboards, the digital pens, the projector, stuff like that.
+[1896.3s - 1902.4s] SPEAKER_00: And did anybody think anything was like really useful, anything was pretty unsupported?
+[1902.4s - 1924.0s] SPEAKER_03: I think the whiteboard for me is the kind of thing I would use all the time, but it's not quite as useful to us as it could have been maybe just in the way that we, we use it in the sense that once we have an idea out there, or while work was going on in between meetings, that could have been up on a board, you know, as opposed to in like, in text.
+[1925.0s - 1953.4s] SPEAKER_03: And then we could then keep our ideas sort of building on that. I know that people who design cars and you know in aviation, they quite often just have a simple like fiberglass prototype, and it's completely, you know, abstract from the final product, but they use it as a kind of a context to sort of walk around and puzzle and point and discuss and in a way everybody's as we discuss things in theoretically and out of our notebooks, we're just, we're actually just each of us discussing something in each of our own minds.
+[1953.4s - 1965.4s] SPEAKER_03: It wasn't until we had this here, you know, like at one point I peeked across and looked at Craig's paper and I'm like, now I know what he's thinking, because I saw this book, but the whiteboard could have actually been this kind of continuing.
+[1966.8s - 1970.6s] SPEAKER_00: So do you think producing a prototype earlier in the process would have been a good idea?
+[1970.6s - 1990.5s] SPEAKER_04: I think the focus of it a lot was the PowerPoint as opposed to the whiteboard. And I think that that is also does hinder certain things. I think it would be cooler to have the whiteboard rather than the PowerPoint or maybe the whiteboard and the PowerPoint in the same place.
+[1990.5s - 2003.5s] SPEAKER_03: Yeah, because the PowerPoint was provided to us while we had time to prepare. Whereas I can imagine if I've been encouraged to use paintbrush, for example, or whatever, I would have actually used it.
+[2005.6s - 2009.6s] SPEAKER_03: Just because that's sort of how we were set up to use all we had our time.
+[2010.8s - 2025.5s] SPEAKER_04: I think there were too many PowerPoints in the meetings. The plugin and the plugins spent a lot of time doing that and a lot of information on the PowerPoints. I don't think we needed to actually, we could have gone through them very verbally, especially my slides, I felt that.
+[2025.5s - 2028.3s] SPEAKER_04: I think we just, you know, as opposed to having to present them.
+[2028.3s - 2031.9s] SPEAKER_00: What about the digital pens? Did you find them easy enough to use?
+[2033.4s - 2039.4s] SPEAKER_04: I think clunky. Yep, clunky. Agreed.
+[2043.5s - 2049.6s] SPEAKER_04: Having to tick it before you go off was a bit hindering as well because you're halfway through a thought and then you run out of paper and then you have to jump.
+[2049.6s - 2065.5s] SPEAKER_00: I think at the very start of today, I wrote a whole lot of stuff, didn't click note on one, then went back and wrote one tiny thing on another page, but then did click note. So I'm quite worried that I've just written over the top of it or something, but they'll have my paper anyway.
+[2066.3s - 2074.1s] SPEAKER_04: I think the pen is very intuitive. Everybody knows how to use it. We don't have to worry. The pen is good. It's not the best thing.
+[2074.6s - 2081.6s] SPEAKER_03: On the topic of the technology, it just occurred to me that we actually didn't need to move our computers because each computer has all of the files.
+[2082.3s - 2084.9s] SPEAKER_03: Yeah. It just occurred to me that they... Yeah, we only needed one computer.
+[2084.9s - 2090.0s] SPEAKER_03: We only actually needed one computer. Yeah. If there had been a fifth, it could have just been sitting there ready to go the whole time.
+[2090.1s - 2099.4s] SPEAKER_04: And the computer may not be conducive to a meeting because you tend to look at your computer and want to have the urge to check something.
+[2099.7s - 2101.9s] SPEAKER_04: Yeah. It's useful, but...
+[2101.9s - 2104.2s] SPEAKER_00: Do you think the computers just provide distraction in the meeting?
+[2104.6s - 2107.0s] SPEAKER_04: I think too many computers are just distracting.
+[2110.0s - 2120.9s] SPEAKER_00: I like to have things written down in front of me, actually. A lot of the stuff that was emailed to me, I ended up writing down there or something, so I could look at it really quickly and not have the distraction of all of that.
+[2121.8s - 2123.2s] SPEAKER_00: I don't know about anybody else.
+[2126.3s - 2132.7s] SPEAKER_00: What else? I'm not really sure what they're looking for in the same new ideas find.
+[2135.0s - 2140.2s] SPEAKER_00: I don't know. Can you think of anything else that would have been helpful today at all?
+[2144.5s - 2159.0s] SPEAKER_03: The main one for me is that the process in a natural context would not have been interrupted by this necessity to just communicate ourselves.
+[2160.8s - 2175.0s] SPEAKER_03: That's kind of a new idea for me, is that idea that it's hard to keep working forward on a team-based project when you're told you must now work away from each other.
+[2176.2s - 2184.1s] SPEAKER_00: Yeah. I think it was quite good that we had time limits on the meetings because they really could have run on. My experience at meetings is that they really do.
+[2184.1s - 2192.4s] SPEAKER_00: You can spend a lot of time talking about it. The only thing is though, when we had our meeting about the conceptual design, I thought maybe another 15 minutes would have been useful there.
+[2197.9s - 2214.5s] SPEAKER_00: I think maybe if we'd all been working in the one room and they just said, every hour or something, everybody make sure you have a short meeting and then just to have something written down, just a milestone if you like.
+[2214.5s - 2216.7s] SPEAKER_00: I don't know if that matters in having meetings.
+[2220.4s - 2227.1s] SPEAKER_00: So in closing, I haven't got my five minutes to go. Oh, there it is. Five minutes to go. Wonderful.
+[2227.6s - 2232.9s] SPEAKER_00: Are the costs in the budget? Yes, they are. And is the project evaluated? Yes, it is.
+[2233.5s - 2234.2s] SPEAKER_00: So now celebrate.
+[2235.3s - 2236.8s] SPEAKER_04: So we have Ninja Homer.
+[2238.6s - 2241.9s] SPEAKER_00: Well, apparently now I write the final report. What are you guys doing now?
+[2242.4s - 2243.8s] SPEAKER_00: I don't know. Oh wow.
+[2245.7s - 2246.7s] SPEAKER_00: That is lovely.
+[2248.6s - 2251.8s] SPEAKER_04: I said Ninja Homer. What did you call it? Ninja Homer.
+[2252.8s - 2253.9s] SPEAKER_04: See, it looks like Homer Simpson.
+[2256.3s - 2259.1s] SPEAKER_00: Is that just the logo or is it doing a thing?
+[2259.2s - 2262.6s] SPEAKER_00: Yeah, it's just the logo. Just the logo and then like Ninja Homer.
+[2265.4s - 2271.3s] SPEAKER_04: The red is supposed to represent whatever else you want to print on the side of it.
+[2271.6s - 2273.3s] SPEAKER_03: Crashing technology or something.
+[2274.1s - 2276.8s] SPEAKER_04: You can wear Homer. You can throw Homer when you're frustrated.
+[2276.8s - 2277.4s] SPEAKER_04: Duh.
+[2279.8s - 2284.9s] SPEAKER_00: That's cool. I'm slightly gutted that we couldn't get plastic and rubber. I think that would have been nice.
+[2286.4s - 2290.2s] SPEAKER_00: Oh well. Maybe if not our real reaction should give us more money.
+[2290.4s - 2292.8s] SPEAKER_04: Oh, I did learn something. Play-Doh is useful.
+[2293.7s - 2299.8s] SPEAKER_04: No, it is. It is useful in conceptualizing, in being creative.
+[2300.2s - 2303.2s] SPEAKER_04: Really? It's like you say it's something you can put your hands on and feel and touch.
+[2303.2s - 2307.6s] SPEAKER_04: You get a sense where we were playing with the Play-Doh and the ideas came with the Play-Doh.
+[2307.6s - 2307.9s] SPEAKER_04: Did they?
+[2308.0s - 2310.4s] SPEAKER_04: Rather than with everything else. You might want to write that down.
+[2311.1s - 2312.1s] SPEAKER_04: I'm just filling in with the Play-Doh.
+[2312.7s - 2313.1s] SPEAKER_04: Play-Doh.
+[2314.7s - 2316.2s] SPEAKER_02: I forgot how good Play-Doh smells.
+[2317.0s - 2318.3s] SPEAKER_00: Yeah, it smells funny, doesn't it?
+[2318.9s - 2320.6s] SPEAKER_03: Play-Dohs are actually edible, aren't they?
+[2321.0s - 2323.4s] SPEAKER_04: Yeah, let's stuff real. I think it has to be.
+[2323.4s - 2326.1s] SPEAKER_04: It's just wheat. It's the stuff that your mom could make with preservatives.
+[2328.0s - 2330.7s] SPEAKER_00: What are your summarizing words about Play-Doh?
+[2331.2s - 2338.7s] SPEAKER_04: It's helpful to the creative process. It engages all your senses, not just your sight, but your sense of feel, your sense of touch.
+[2339.0s - 2352.7s] SPEAKER_04: And it helps you to understand dimension as well. I think that's very helpful because it starts to pop up, whereas on a piece of paper, on a computer, on a board, even with a 3D graphic thing, it still requires a lot.
+[2353.1s - 2353.3s] SPEAKER_04: Tangible.
+[2354.3s - 2357.2s] SPEAKER_04: Tangible, that's a nice word. It becomes tangible.
+[2359.8s - 2360.5s] SPEAKER_00: Tangible.
+[2363.5s - 2363.5s] UNKNOWN: 
+[2371.1s - 2375.6s] SPEAKER_00: I don't know if there's anything else we need to discuss.
+[2377.1s - 2377.3s] SPEAKER_00: Nope.
+[2377.3s - 2378.4s] SPEAKER_00: That's about it, really.
+[2381.5s - 2382.9s] SPEAKER_00: Just sit still, I guess.
+[2382.9s - 2384.9s] SPEAKER_03: Do we retreat to our...
+[2387.1s - 2388.9s] SPEAKER_03: I think we could probably do it here.
+[2389.9s - 2395.2s] SPEAKER_00: Well, I don't know. I'm sure a little thing will pop up any minute now.
+[2395.9s - 2396.9s] SPEAKER_04: Can we turn off the microphones?
+[2398.3s - 2399.9s] SPEAKER_00: Yeah, the meeting's over.
+[2401.0s - 2403.2s] SPEAKER_04: And my microphone has no signal.
+[2406.3s - 2407.9s] SPEAKER_04: Which would explain why...
+[2409.0s - 2410.1s] SPEAKER_04: I don't get any sound.
+[2411.1s - 2411.7s] SPEAKER_04: Mine doesn't either.
+[2412.5s - 2414.8s] SPEAKER_04: Yeah, maybe because the power's down.
+[2418.4s - 2422.8s] SPEAKER_03: I think the time has to run out for us to get any more instructions, hasn't it?
+[2422.8s - 2424.2s] UNKNOWN: Yeah, I don't know if that's the thing.
+[2427.1s - 2427.9s] UNKNOWN: Is it on?
+[2429.5s - 2429.9s] SPEAKER_03: No.
+[2448.2s - 2451.0s] SPEAKER_03: That's really cool. I can see the...
+[2451.0s - 2452.9s] SPEAKER_03: When I talk, I can see my own voice.
+[2455.1s - 2456.0s] UNKNOWN: On the...
+[2456.0s - 2456.8s] SPEAKER_03: You ready, watch.
+[2463.2s - 2464.6s] UNKNOWN: Okay.
+[2497.0s - 2498.4s] UNKNOWN: Okay.
+[2527.0s - 2528.4s] UNKNOWN: Okay.
+[2557.0s - 2558.4s] UNKNOWN: Okay.
+[2587.0s - 2588.4s] UNKNOWN: Okay.
+[2622.7s - 2624.1s] UNKNOWN: Okay.
+
+=== KEY MOMENTS ===
+[0:00:06] DECISION - SPEAKER_00
+Nội dung: Well, this is the final detailed design meeting.
+Mô tả: The final detailed design meeting will take place
+
+[0:00:06] APPOINTMENT - SPEAKER_00
+Nội dung: Well, this is the final detailed design meeting.
+Mô tả: final detailed design meeting
+
+[0:00:18] DECISION - SPEAKER_00
+Nội dung: And the end result of this meeting has to be a decision on the details of the remote
+Mô tả: decision on details of the remote
+
+[0:00:18] APPOINTMENT - SPEAKER_00
+Nội dung: And the end result of this meeting has to be a decision on the details of the remote
+Mô tả: meeting
+
+[0:00:23] DECISION - SPEAKER_00
+Nội dung: control, like absolute final decision.
+Mô tả: control the outcome of the game
+
+[0:00:25] DECISION - SPEAKER_00
+Nội dung: And then I'm going to have to specify the final design in the final report.
+Mô tả: I'm going to have to specify the final design
+
+[0:00:31] APPOINTMENT - SPEAKER_00
+Nội dung: So just from from last time to recap, we said we were going to have a snowman shaped remote
+Mô tả: Christmas
+
+[0:01:39] APPOINTMENT - SPEAKER_02
+Nội dung: Apart from that, it's pretty much the same as we discussed last time.
+Mô tả: I'm going to have a meeting.
+
+[0:01:42] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: And there isn't it doesn't open up to the advanced functions.
+Mô tả: What is the best way to solve this problem?
+
+[0:02:01] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: doing.
+Mô tả: What is the best way to do this?
+
+[0:02:10] ACTION_ITEM - SPEAKER_04
+Nội dung: It's a very simple LCD light or as many the minimum amount we need that the user will automatically
+Mô tả: LED light
+
+[0:03:09] APPOINTMENT - SPEAKER_04
+Nội dung: And so that would be about a centimeter for a button.
+Mô tả: A meeting
+
+[0:03:17] APPOINTMENT - SPEAKER_04
+Nội dung: Four centimeters plus maybe five, nine, seven, eight.
+Mô tả: meeting
+
+[0:03:26] APPOINTMENT - SPEAKER_00
+Nội dung: Ten centimeters.
+Mô tả: appointment or meeting
+
+[0:03:29] APPOINTMENT - SPEAKER_00
+Nội dung: So ten centimeters in height.
+Mô tả: appointment
+
+[0:03:35] APPOINTMENT - SPEAKER_03
+Nội dung: In fact, a pen is about ten centimeters usually.
+Mô tả: meeting
+
+[0:03:54] APPOINTMENT - SPEAKER_02
+Nội dung: We're going to have again the sort of the foggy yellow from last time that went up when you pushed the button.
+Mô tả: appointment
+
+[0:04:01] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: So just could you list all the things that it does so I can write them in the report?
+Mô tả: What does it do?
+
+[0:04:39] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: Do we need five?
+Mô tả: Question: How many people are there in the school?
+
+[0:04:40] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I don't think five is.
+Mô tả: How many people are there in the world?
+
+[0:04:50] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: What else can you do?
+Mô tả: Write a story.
+
+[0:05:11] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: And what else do you do with the jog dial?
+Mô tả: The jog dial is used to measure the distance you can run.
+
+[0:05:33] TASK_ASSIGNMENT - SPEAKER_02
+Nội dung: What can a TV do?
+Mô tả: Turn on the TV
+
+[0:05:46] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: So you have a VCR, you have which input do you have.
+Mô tả: What's the best input for a VCR?
+
+[0:05:55] ACTION_ITEM - SPEAKER_04
+Nội dung: A lot of these things will have to be free and open for users to define them.
+Mô tả: What is the best way to define things?
+
+[0:06:11] APPOINTMENT - SPEAKER_04
+Nội dung: You can update the balance.
+Mô tả: appointment
+
+[0:06:30] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Is there anything else at all it can do?
+Mô tả: What is the best title for this passage?
+
+[0:06:34] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I just need to know so I can write it down.
+Mô tả: What do you need to know to write a letter?
+
+[0:07:03] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Do we have kinetic as well?
+Mô tả: What is kinetic energy?
+
+[0:07:30] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: What does it mean by single and double, do you know?
+Mô tả: Single and double are the same thing.
+
+[0:07:33] TASK_ASSIGNMENT - SPEAKER_02
+Nội dung: I think single just be sort of one, sort of over, where it doubles this sort of thing.
+Mô tả: What is the best title for a song?
+
+[0:07:36] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: So we want double curved.
+Mô tả: We want to make a double curved.
+
+[0:07:49] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: And we want it special colors, don't we?
+Mô tả: What color do you want it to be?
+
+[0:08:47] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Where does the number four come from?
+Mô tả: the fourth letter of the alphabet
+
+[0:08:54] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: So we're writing down four?
+Mô tả: How many letters do you need to write down?
+
+[0:08:54] ACTION_ITEM - SPEAKER_04
+Nội dung: We're just estimating that, yeah, it will be less.
+Mô tả: Is there a way to make it less expensive?
+
+[0:09:48] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: Because when you do something on the TV, the TV responds and reacts as well.
+Mô tả: What is the best title for this passage?
+
+[0:10:03] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: Which I think is a technically doable thing.
+Mô tả: What is the best way to do this?
+
+[0:10:41] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Do you think?
+Mô tả: What do you think?
+
+[0:10:46] APPOINTMENT - SPEAKER_04
+Nội dung: It's like three times the number of buttons.
+Mô tả: a meeting
+
+[0:11:19] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Do you want color differentiation here?
+Mô tả: What color do you want?
+
+[0:11:47] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: So take away that completely.
+Mô tả: That's it.
+
+[0:11:51] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: So we do have 0.5 euro to play with if we wanted.
+Mô tả: Make sure we have enough money to play with.
+
+[0:11:59] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Doesn't say so.
+Mô tả: No, it's not.
+
+[0:12:10] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Does that mean that one button has a special form?
+Mô tả: yes
+
+[0:12:25] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: It'll show you what you're doing.
+Mô tả: Use a magnifying glass to see what you're doing.
+
+[0:12:42] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: What do you mean by profile?
+Mô tả: Profile is a term used to describe a person or group of people.
+
+[0:12:51] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: We didn't have enough play dough to make it.
+Mô tả: To make a play dough, we used a large bowl.
+
+[0:12:55] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: Okay, just don't know.
+Mô tả: What is the best title for this passage?
+
+[0:13:08] APPOINTMENT - SPEAKER_00
+Nội dung: Width wise, we're looking at about what, three centimeters or something?
+Mô tả: a meeting
+
+[0:13:21] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: How tall do you envisage being?
+Mô tả: How tall would you like to be?
+
+[0:13:25] APPOINTMENT - SPEAKER_00
+Nội dung: About two centimeters.
+Mô tả: appointment
+
+[0:13:58] DECISION - SPEAKER_00
+Nội dung: This is what the final spec is going to be.
+Mô tả: The final spec is going to be the same as the original.
+
+[0:14:06] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: It's probably just, I don't know if it's worth getting into.
+Mô tả: Write a short story.
+
+[0:15:23] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: Do you want me to do my design evaluation last?
+Mô tả: Do you want me to do my design evaluation last?
+
+[0:15:36] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Yeah, go for that first. I wasn't entirely sure what he was supposed to be doing that.
+Mô tả: Go for that first.
+
+[0:15:46] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: I'll try and do it as quick as possible.
+Mô tả: Make a list of all the things you want to do in your life.
+
+[0:15:54] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I don't think you need the power.
+Mô tả: What do you want to do with the power?
+
+[0:15:58] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I don't need the PowerPoint?
+Mô tả: What can I do for you?
+
+[0:16:02] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: So then you have a bit more freedom.
+Mô tả: If you want to have a little more freedom, you can have a little more freedom.
+
+[0:16:04] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I'll just do a bit more.
+Mô tả: What will you do next?
+
+[0:16:51] DECISION - SPEAKER_03
+Nội dung: This will be a way for us to go through and decide if we review where we stand.
+Mô tả: Decision
+
+[0:16:51] ACTION_ITEM - SPEAKER_03
+Nội dung: This will be a way for us to go through and decide if we review where we stand.
+Mô tả: Agenda item
+
+[0:17:25] DECISION - SPEAKER_03
+Nội dung: So we just come to an agreement.
+Mô tả: We agree to a settlement.
+
+[0:17:40] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: What does anybody else think?
+Mô tả: What does anybody else think?
+
+[0:17:41] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: My only reservation with it was that we basically went with yellow because it's the company's color and I don't know if yellow is going to really be a hit.
+Mô tả: Decide on a color.
+
+[0:17:53] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: What do you guys think?
+Mô tả: What do you guys think?
+
+[0:18:47] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: The blue colors don't actually represent the color except for the red button.
+Mô tả: The color of the button is blue.
+
+[0:19:16] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: What do you guys think?
+Mô tả: What do you guys think?
+
+[0:19:53] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Going to have that on the side, don't we, right there, I think.
+Mô tả: We're going to have that on the side.
+
+[0:21:39] DISAGREEMENT - SPEAKER_03
+Nội dung: Sort of like more of a three-dimensional shape as well as opposed to just that flat.
+Mô tả: It's a flat shape
+
+[0:21:59] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: Obviously, we can just abandon this.
+Mô tả: What is the best way to do this?
+
+[0:22:01] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: Just thinking about what we originally set out to do.
+Mô tả: Think about what we wanted to do.
+
+[0:22:15] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Or am I? I don't know what your instructions have been.
+Mô tả: What are you doing?
+
+[0:22:28] ACTION_ITEM - SPEAKER_00
+Nội dung: I will, yeah.
+Mô tả: Would you like to go to a movie?
+
+[0:22:33] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Well, next up then, because we've done finance, is the project evaluation.
+Mô tả: What is the project evaluation?
+
+[0:22:33] APPOINTMENT - SPEAKER_00
+Nội dung: Well, next up then, because we've done finance, is the project evaluation.
+Mô tả: Project Evaluation
+
+[0:22:44] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: So I'm playing with the Play-Doh as well.
+Mô tả: Play with the Play-Doh.
+
+[0:22:49] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: Is he still playing with the Play-Doh?
+Mô tả: To find out if a child is still playing the Play-Doh,
+
+[0:23:23] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Well, do you want to just individually say what you think about these four points and not those four points, my four points?
+Mô tả: No, I don't think so.
+
+[0:24:04] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: As I know, we'll do this alphabetically.
+Mô tả: To make a chart, we need to find out the order in which the objects are arranged.
+
+[0:24:09] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Do you want to start, Andrew?
+Mô tả: No, I don't.
+
+[0:24:13] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I don't know.
+Mô tả: What is the best title for this passage?
+
+[0:24:23] DISAGREEMENT - SPEAKER_03
+Nội dung: The room is fairly institutional, but the main thing is I think our use of this space is more just to report on things as opposed to be creative and constructive.
+Mô tả: Is this a good place to work?
+
+[0:24:57] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Do you feel that you were able to have quite a lot of creative input into this?
+Mô tả: Yes, I think so.
+
+[0:25:12] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I don't think it means the room as in this room.
+Mô tả: What does the word "room" mean?
+
+[0:25:53] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: So what do we do?
+Mô tả: So what do we do?
+
+[0:26:11] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: It's like a balloon in a cage, it can go so big, if not hit the side, the constraints do come in.
+Mô tả: To make a balloon in a cage, you'd better make it big.
+
+[0:26:23] APPOINTMENT - SPEAKER_00
+Nội dung: Next up is Craig.
+Mô tả: appointment
+
+[0:26:25] DECISION - SPEAKER_02
+Nội dung: I agree with his point.
+Mô tả: I agree with his point.
+
+[0:26:27] TASK_ASSIGNMENT - SPEAKER_02
+Nội dung: It's quite a lot of fun to go through and then you have to start at the end and go, right, we've got to cut everything out because we don't have enough money.
+Mô tả: What is the best title for this passage?
+
+[0:26:35] APPOINTMENT - SPEAKER_04
+Nội dung: I think another point is that the meetings are more brainstorming sessions than meetings, so time is also a very strong factor and structure.
+Mô tả: meetings
+
+[0:26:46] APPOINTMENT - SPEAKER_04
+Nội dung: Because for brainstorming meeting, you want a structure that allows ideas to get tossed, to be evaluated and to be reviewed and to get feedback and come back.
+Mô tả: brainstorming meeting
+
+[0:27:09] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: It does actually affect whether you feel comfortable to communicate.
+Mô tả: How do you feel when you talk to someone?
+
+[0:27:28] APPOINTMENT - SPEAKER_04
+Nội dung: And the time given also restricts.
+Mô tả: a meeting
+
+[0:27:39] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I don't know if that means like if I did a good job or something.
+Mô tả: How would you describe your work?
+
+[0:28:01] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: I mean, my personal views on leadership is that effective leadership sort of gives people a certain room for freedom and delegation,
+Mô tả: I mean, my personal views on leadership is that effective leadership sort of gives people a certain room for freedom and delegation
+
+[0:28:22] APPOINTMENT - SPEAKER_03
+Nội dung: and then having you with the meeting agenda is actually quite a confining framework to work within.
+Mô tả: meeting
+
+[0:28:43] DISAGREEMENT - SPEAKER_03
+Nội dung: It turns the individual into more of like a sort of predetermined mechanism as opposed to...
+Mô tả: It is a purely mechanical mechanism
+
+[0:28:57] ACTION_ITEM - SPEAKER_04
+Nội dung: The interactions are very structured.
+Mô tả: What are the interactions like?
+
+[0:28:58] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I think structure is probably what you're saying that each individual is structured to one particular task rather than controlling.
+Mô tả: What is the best title for this passage?
+
+[0:29:06] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I don't mean as a sense of control because decisions have been made in terms of a consensus, right?
+Mô tả: What is the meaning of "control"?
+
+[0:29:06] DECISION - SPEAKER_04
+Nội dung: I don't mean as a sense of control because decisions have been made in terms of a consensus, right?
+Mô tả: no
+
+[0:29:10] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: We go around and we think about it, but that process actually says you have to do it in a certain way.
+Mô tả: What is the process of thinking about something?
+
+[0:29:17] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: It doesn't tell you, you know, sometimes you might want to be a bit more creative in terms of the process.
+Mô tả: Write a story.
+
+[0:29:17] APPOINTMENT - SPEAKER_04
+Nội dung: It doesn't tell you, you know, sometimes you might want to be a bit more creative in terms of the process.
+Mô tả: appointment
+
+[0:29:31] APPOINTMENT - SPEAKER_02
+Nội dung: I reckon that was a bit hard because we could only discuss things in the meeting.
+Mô tả: Meeting
+
+[0:29:36] APPOINTMENT - SPEAKER_02
+Nội dung: If we could just go up to somebody outside the meeting and have a quick talk with them, it would have been a lot easier.
+Mô tả: meeting
+
+[0:29:52] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: It doesn't have a messenger that would go, woo!
+Mô tả: What is the best title for this passage?
+
+[0:30:02] APPOINTMENT - SPEAKER_00
+Nội dung: Okay, so to summarise the teamwork issue, saying that if we could communicate outside the meeting, you know, just like quick questions, quick thoughts, whatever, it probably would be easier.
+Mô tả: meeting
+
+[0:30:02] DISAGREEMENT - SPEAKER_00
+Nội dung: Okay, so to summarise the teamwork issue, saying that if we could communicate outside the meeting, you know, just like quick questions, quick thoughts, whatever, it probably would be easier.
+Mô tả: The teamwork issue
+
+[0:30:13] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I think the tools that they were given, the tool set that were given to us are fancy, but they don't support collaboration.
+Mô tả: What are the tools that they were given to us?
+
+[0:30:19] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I think that's the word. They don't support the team working together.
+Mô tả: What does the word "team" mean?
+
+[0:30:25] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: Yeah, I mean, sort of taking upon that idea, the way I see this is that the structure in which we've approached this whole task is quite contrary to the principle of teamwork, because the tasks were sort of divided, and then the work went on in isolation.
+Mô tả: Is this a teamwork problem?
+
+[0:30:47] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: I don't know what you guys did while you were together. Maybe that was a bit different.
+Mô tả: What did you do while you were together?
+
+[0:30:51] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: Yeah, but, but actually, if you if you imagine the entire, the completely same task given to us, but us said, okay, first thing we have to do is come up with, let's say, a design concept, and we sit here together and do it.
+Mô tả: Design a design concept.
+
+[0:31:07] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: Well, that's what teamwork is to say, okay, go off and don't talk to each other. It's actually sort of predisposes you to quite the contrary of teamwork.
+Mô tả: Go off and talk to each other.
+
+[0:31:17] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: Not that we haven't done I think the best we could have done.
+Mô tả: What have we done?
+
+[0:31:42] APPOINTMENT - SPEAKER_03
+Nội dung: I think the whiteboard for me is the kind of thing I would use all the time, but it's not quite as useful to us as it could have been maybe just in the way that we, we use it in the sense that once we have an idea out there, or while work was going on in between meetings, that could have been up on a board, you know, as opposed to in like, in text.
+Mô tả: meetings
+
+[0:31:42] DISAGREEMENT - SPEAKER_03
+Nội dung: I think the whiteboard for me is the kind of thing I would use all the time, but it's not quite as useful to us as it could have been maybe just in the way that we, we use it in the sense that once we have an idea out there, or while work was going on in between meetings, that could have been up on a board, you know, as opposed to in like, in text.
+Mô tả: It's not as useful as it should be
+
+[0:32:04] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: And then we could then keep our ideas sort of building on that. I know that people who design cars and you know in aviation, they quite often just have a simple like fiberglass prototype, and it's completely, you know, abstract from the final product, but they use it as a kind of a context to sort of walk around and puzzle and point and discuss and in a way everybody's as we discuss things in theoretically and out of our notebooks, we're just, we're actually just each of us discussing something in each of our own minds.
+Mô tả: And then we could keep our ideas sort of building on that.
+
+[0:32:04] DECISION - SPEAKER_03
+Nội dung: And then we could then keep our ideas sort of building on that. I know that people who design cars and you know in aviation, they quite often just have a simple like fiberglass prototype, and it's completely, you know, abstract from the final product, but they use it as a kind of a context to sort of walk around and puzzle and point and discuss and in a way everybody's as we discuss things in theoretically and out of our notebooks, we're just, we're actually just each of us discussing something in each of our own minds.
+Mô tả: Decision
+
+[0:32:46] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: So do you think producing a prototype earlier in the process would have been a good idea?
+Mô tả: Yes, I think so.
+
+[0:32:50] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I think the focus of it a lot was the PowerPoint as opposed to the whiteboard. And I think that that is also does hinder certain things. I think it would be cooler to have the whiteboard rather than the PowerPoint or maybe the whiteboard and the PowerPoint in the same place.
+Mô tả: Is there a way to have a whiteboard and a whiteboard in the same room?
+
+[0:32:50] DISAGREEMENT - SPEAKER_04
+Nội dung: I think the focus of it a lot was the PowerPoint as opposed to the whiteboard. And I think that that is also does hinder certain things. I think it would be cooler to have the whiteboard rather than the PowerPoint or maybe the whiteboard and the PowerPoint in the same place.
+Mô tả: I think it would be cooler to have the whiteboard rather than the PowerPoint
+
+[0:33:10] APPOINTMENT - SPEAKER_03
+Nội dung: Yeah, because the PowerPoint was provided to us while we had time to prepare. Whereas I can imagine if I've been encouraged to use paintbrush, for example, or whatever, I would have actually used it.
+Mô tả: a presentation
+
+[0:33:25] APPOINTMENT - SPEAKER_03
+Nội dung: Just because that's sort of how we were set up to use all we had our time.
+Mô tả: a meeting
+
+[0:33:30] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I think there were too many PowerPoints in the meetings. The plugin and the plugins spent a lot of time doing that and a lot of information on the PowerPoints. I don't think we needed to actually, we could have gone through them very verbally, especially my slides, I felt that.
+Mô tả: Too many PowerPoints
+
+[0:33:30] APPOINTMENT - SPEAKER_04
+Nội dung: I think there were too many PowerPoints in the meetings. The plugin and the plugins spent a lot of time doing that and a lot of information on the PowerPoints. I don't think we needed to actually, we could have gone through them very verbally, especially my slides, I felt that.
+Mô tả: meetings
+
+[0:33:45] DISAGREEMENT - SPEAKER_04
+Nội dung: I think we just, you know, as opposed to having to present them.
+Mô tả: We don't need to present them
+
+[0:33:53] DECISION - SPEAKER_04
+Nội dung: I think clunky. Yep, clunky. Agreed.
+Mô tả: I think it's clunky.
+
+[0:34:26] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I think the pen is very intuitive. Everybody knows how to use it. We don't have to worry. The pen is good. It's not the best thing.
+Mô tả: What does the writer think of the pen?
+
+[0:34:44] APPOINTMENT - SPEAKER_03
+Nội dung: We only actually needed one computer. Yeah. If there had been a fifth, it could have just been sitting there ready to go the whole time.
+Mô tả: a meeting
+
+[0:34:50] APPOINTMENT - SPEAKER_04
+Nội dung: And the computer may not be conducive to a meeting because you tend to look at your computer and want to have the urge to check something.
+Mô tả: meeting
+
+[0:35:01] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Do you think the computers just provide distraction in the meeting?
+Mô tả: To answer the question, consider the following. (A) Computers are a distraction. (B) Computers are a distraction. (C) Computers are a distraction.
+
+[0:35:01] APPOINTMENT - SPEAKER_00
+Nội dung: Do you think the computers just provide distraction in the meeting?
+Mô tả: meeting
+
+[0:35:01] ACTION_ITEM - SPEAKER_00
+Nội dung: Do you think the computers just provide distraction in the meeting?
+Mô tả: Is it a good idea to have a computer in the meeting?
+
+[0:35:09] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I like to have things written down in front of me, actually. A lot of the stuff that was emailed to me, I ended up writing down there or something, so I could look at it really quickly and not have the distraction of all of that.
+Mô tả: Write things down.
+
+[0:35:09] ACTION_ITEM - SPEAKER_00
+Nội dung: I like to have things written down in front of me, actually. A lot of the stuff that was emailed to me, I ended up writing down there or something, so I could look at it really quickly and not have the distraction of all of that.
+Mô tả: What is the best way to keep things in front of you?
+
+[0:35:21] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I don't know about anybody else.
+Mô tả: How many people are there in the class?
+
+[0:35:35] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I don't know. Can you think of anything else that would have been helpful today at all?
+Mô tả: What would you like to do today?
+
+[0:36:16] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Yeah. I think it was quite good that we had time limits on the meetings because they really could have run on. My experience at meetings is that they really do.
+Mô tả: What was the purpose of the meeting?
+
+[0:36:16] APPOINTMENT - SPEAKER_00
+Nội dung: Yeah. I think it was quite good that we had time limits on the meetings because they really could have run on. My experience at meetings is that they really do.
+Mô tả: meetings
+
+[0:36:24] APPOINTMENT - SPEAKER_00
+Nội dung: You can spend a lot of time talking about it. The only thing is though, when we had our meeting about the conceptual design, I thought maybe another 15 minutes would have been useful there.
+Mô tả: meeting
+
+[0:36:37] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I think maybe if we'd all been working in the one room and they just said, every hour or something, everybody make sure you have a short meeting and then just to have something written down, just a milestone if you like.
+Mô tả: Have a short meeting.
+
+[0:36:37] APPOINTMENT - SPEAKER_00
+Nội dung: I think maybe if we'd all been working in the one room and they just said, every hour or something, everybody make sure you have a short meeting and then just to have something written down, just a milestone if you like.
+Mô tả: short meeting
+
+[0:36:54] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I don't know if that matters in having meetings.
+Mô tả: What is the best way to have a meeting?
+
+[0:36:54] APPOINTMENT - SPEAKER_00
+Nội dung: I don't know if that matters in having meetings.
+Mô tả: a meeting
+
+[0:37:18] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Well, apparently now I write the final report. What are you guys doing now?
+Mô tả: I'm writing a report.
+
+[0:37:18] DECISION - SPEAKER_00
+Nội dung: Well, apparently now I write the final report. What are you guys doing now?
+Mô tả: I wrote the final report
+
+[0:37:22] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I don't know. Oh wow.
+Mô tả: I don't know.
+
+[0:37:36] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Is that just the logo or is it doing a thing?
+Mô tả: The logo is a good idea.
+
+[0:38:06] ACTION_ITEM - SPEAKER_00
+Nội dung: Oh well. Maybe if not our real reaction should give us more money.
+Mô tả: What should we do next?
+
+[0:38:10] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: Oh, I did learn something. Play-Doh is useful.
+Mô tả: What did you learn about Play-Doh?
+
+[0:38:23] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: You get a sense where we were playing with the Play-Doh and the ideas came with the Play-Doh.
+Mô tả: Play with the Play-Doh.
+
+[0:38:27] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: Rather than with everything else. You might want to write that down.
+Mô tả: With everything else.
+
+[0:38:31] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I'm just filling in with the Play-Doh.
+Mô tả: Make a play-doh.
+
+[0:38:32] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: Play-Doh.
+Mô tả: Make a play-doh.
+
+[0:38:34] TASK_ASSIGNMENT - SPEAKER_02
+Nội dung: I forgot how good Play-Doh smells.
+Mô tả: What do you think of Play-Doh?
+
+[0:38:37] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Yeah, it smells funny, doesn't it?
+Mô tả: What do you think of the smell of the perfume?
+
+[0:38:38] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: Play-Dohs are actually edible, aren't they?
+Mô tả: To make a play-doh, you need to make a dough.
+
+[0:38:47] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: What are your summarizing words about Play-Doh?
+Mô tả: Play-Doh
+
+[0:39:31] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: I don't know if there's anything else we need to discuss.
+Mô tả: What is the best way to start the discussion?
+
+[0:39:42] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: Do we retreat to our...
+Mô tả: We must retreat to our place of origin.
+
+[0:39:47] TASK_ASSIGNMENT - SPEAKER_03
+Nội dung: I think we could probably do it here.
+Mô tả: What is the best way to do this?
+
+[0:39:49] TASK_ASSIGNMENT - SPEAKER_00
+Nội dung: Well, I don't know. I'm sure a little thing will pop up any minute now.
+Mô tả: What's the matter?
+
+[0:39:49] ACTION_ITEM - SPEAKER_00
+Nội dung: Well, I don't know. I'm sure a little thing will pop up any minute now.
+Mô tả: What's wrong with my computer?
+
+[0:39:58] APPOINTMENT - SPEAKER_00
+Nội dung: Yeah, the meeting's over.
+Mô tả: Meeting
+
+[0:40:08] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: I don't get any sound.
+Mô tả: Is there anything I can do?
+
+[0:40:11] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: Mine doesn't either.
+Mô tả: I don't think I'll be able to make it to the final.
+
+[0:40:12] TASK_ASSIGNMENT - SPEAKER_04
+Nội dung: Yeah, maybe because the power's down.
+Mô tả: Maybe because the power's down.
+
+[0:40:18] APPOINTMENT - SPEAKER_03
+Nội dung: I think the time has to run out for us to get any more instructions, hasn't it?
+Mô tả: appointment
+
+[0:40:22] TASK_ASSIGNMENT - UNKNOWN
+Nội dung: Yeah, I don't know if that's the thing.
+Mô tả: I don't know if that's the thing.
+
+=== PHÂN TÍCH NGƯỜI NÓI ===
+SPEAKER_00:
+  - Thời gian nói: 577.0s
+  - Số từ: 1855
+  - Số lần phát biểu: 251
+
+UNKNOWN:
+  - Thời gian nói: 14.1s
+  - Số từ: 27
+  - Số lần phát biểu: 31
+
+SPEAKER_02:
+  - Thời gian nói: 102.4s
+  - Số từ: 458
+  - Số lần phát biểu: 41
+
+SPEAKER_04:
+  - Thời gian nói: 545.3s
+  - Số từ: 1835
+  - Số lần phát biểu: 205
+
+SPEAKER_03:
+  - Thời gian nói: 611.7s
+  - Số từ: 1872
+  - Số lần phát biểu: 159
+
